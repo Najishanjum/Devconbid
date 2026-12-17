@@ -87,4 +87,4 @@ npm run build
 Built by najish   for devcon
 IBW  Ethglobal mmumbai 
 
-noone of th loss
+noone of th loss NON OF THE LOSSS
